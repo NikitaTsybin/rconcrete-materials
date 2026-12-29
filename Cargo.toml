@@ -1,0 +1,11 @@
+[package]
+name = "rconcrete-materials"
+version = "0.2.1"
+edition = "2024"
+repository = "https://github.com/NikitaTsybin/rconcrete-materials"
+description = "Характеристики бетона и арматуры по СП 63 и конструкционных сталей по СП 16"
+publish = false
+autobins = false
+
+[lib]
+path = "src/lib.rs"

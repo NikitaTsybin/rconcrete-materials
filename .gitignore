@@ -1,0 +1,9 @@
+/target/
+/.cargo/credentials*
+/.env
+/.env.*
+/.idea/
+/.vscode/
+/.vs/
+/AGENTS.md
+/HANDOFF.md
